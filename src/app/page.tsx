@@ -82,8 +82,8 @@ export default function Home() {
         <section id="collections" className="mx-auto max-w-7xl px-6 py-16 scroll-mt-20">
           <h2 className="text-2xl font-semibold">Collections</h2>
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["men","women","offers"].map((category, idx) => {
-              const thumbs = getDesignThumbs(category as any, 6);
+            {(["men","women","offers"] as const).map((category, idx) => {
+              const thumbs = getDesignThumbs(category, 6);
               const title = category[0].toUpperCase() + category.slice(1);
               const flipHref = category === "men"
                 ? "https://www.flipkart.com/search?q=mr.trendy%20men"
