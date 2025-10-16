@@ -16,7 +16,7 @@ const navItems = [
 export function Header() {
   const [open, setOpen] = useState(false);
   const [logoError, setLogoError] = useState(false);
-  const candidates = useMemo(() => ["/logo.png", "/logo.jpg", "/logo.jpeg", "/logo.webp"], []);
+  const candidates = useMemo(() => ["/logo.jpg", "/logo.png", "/logo.jpeg", "/logo.webp"], []);
   const [srcIdx, setSrcIdx] = useState(0);
 
   // If an error occurs, try the next candidate path
@@ -29,7 +29,7 @@ export function Header() {
   }, [logoError, srcIdx, candidates.length]);
 
   return (
-    <header className="sticky top-0 z-40 w-full backdrop-blur supports-[backdrop-filter]:bg-black/40 dark:supports-[backdrop-filter]:bg-black/40 supports-[backdrop-filter]:bg-white/60 border-b border-black/10 dark:border-white/10">
+    <header className="sticky top-0 z-40 w-full backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:supports-[backdrop-filter]:bg-black/40 border-b border-black/10 dark:border-white/10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         <Link href="#home" className="group flex items-center gap-2 font-bold text-xl tracking-wide">
           {!logoError && (

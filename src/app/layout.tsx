@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     url: "/",
     siteName: "MR.TRENDY",
     images: [
-      { url: "/og.jpg", width: 1200, height: 630, alt: "MR.TRENDY" },
+      { url: "/logo.jpg", width: 1200, height: 630, alt: "MR.TRENDY" },
     ],
     locale: "en_US",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "MR.TRENDY — Wear Your Attitude",
     description: "Explore the latest youth fashion, fresh fits, and bold styles.",
-    images: ["/og.jpg"],
+    images: ["/logo.jpg"],
   },
   icons: {
     icon: "/favicon.ico",

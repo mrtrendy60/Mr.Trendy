@@ -4,10 +4,10 @@ export function getOrgJsonLd() {
     "@type": "Organization",
     name: "MR.TRENDY",
     url: "https://mrtrendy.example.com",
-    logo: "/og.jpg",
+    logo: "/logo.jpg",
     sameAs: [
-      "https://instagram.com",
-      "https://youtube.com",
+      "https://www.instagram.com/mr.trendy_store?igsh=MWU4bXBnaHdlZWM2Yg==",
+      "https://www.youtube.com/@MR.Trendy-Store",
     ],
   };
 }
